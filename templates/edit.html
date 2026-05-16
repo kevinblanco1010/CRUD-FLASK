@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Editar usuario</title>
+</head>
+<body>
+    <h1>Editar usuario</h1>
+
+    <form method="POST">
+        <label>Nombre:</label>
+        <input type="text" name="nombre" value="{{ usuario[1] }}" required>
+
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" value="{{ usuario[2] }}" required>
+
+        <br><br>
+
+        <button type="submit">Actualizar</button>
+    </form>
+
+    <br>
+    <a href="/">Volver</a>
+</body>
+</html>
